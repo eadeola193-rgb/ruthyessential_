@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ruthyessential - Fashion, elegance and confidence.">
+  <title>Ruthyessential | Fashion & Style</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN AND SIGN-UP SCREEN -->
+<section class="login-screen" id="loginScreen">
+  <form class="login-box" id="loginForm">
+    <img src="logo.png" alt="Ruthyessential logo">
+    <h1>Ruthyessential</h1>
+    <p id="formDescription">Welcome! Please log in to continue.</p>
+
+    <div id="signupNameField" hidden>
+      <label for="signupName">Full Name</label>
+      <input type="text" id="signupName" placeholder="Enter your name">
+    </div>
+
+    <label for="loginEmail">Email Address</label>
+    <input type="email" id="loginEmail" placeholder="Enter your email" required>
+
+    <label for="loginPassword">Password</label>
+    <input type="password" id="loginPassword" placeholder="Enter your password" minlength="6" required>
+
+    <button type="submit" class="main-button" id="loginButton">Login</button>
+    <p id="loginFeedback" class="feedback" aria-live="polite"></p>
+
+    <p class="auth-switch">
+      <span id="switchText">Don't have an account?</span>
+      <button type="button" id="switchAuth">Create Account</button>
+    </p>
+  </form>
+</section>
+
+<!-- MAIN WEBSITE -->
+<div id="siteContent" hidden>
+
+<header class="header">
+  <a href="#home" class="brand">
+    <img src="logo.png" alt="Ruthyessential logo">
+    <span>Ruthyessential</span>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+  <nav id="navigation">
+    <a href="#home">Home</a>
+    <a href="#collections">Collections</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+    <a href="#account">My Account</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HOME -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="eyebrow">WELCOME TO RUTHYESSENTIAL</p>
+      <h1>Discover Your Style. Express Your Confidence.</h1>
+      <p>
+        Explore beautiful fashion, elegant outfits and everyday essentials
+        selected to help you express your personality.
+      </p>
+      <a href="#collections" class="main-button">Explore Collections</a>
+    </div>
+
+    <div class="hero-image">
+      <img src="WhatsApp Image 2026-10-07 at 14.36.27.jpeg"
+           alt="Ruthyessential fashion collection">
+    </div>
+  </section>
+
+  <!-- COLLECTIONS -->
+  <section class="section" id="collections">
+    <div class="section-heading">
+      <p class="eyebrow">OUR COLLECTIONS</p>
+      <h2>Explore Our Fashion</h2>
+      <p>Beautiful styles for different tastes and occasions.</p>
+    </div>
+
+    <div class="product-grid">
+      <article class="product-card">
+        <img src="WhatsApp Image 2026-10-07 at 14.36.27.jpeg" alt="Fashion collection">
+        <div class="product-info">
+          <h3>Fashion Essentials</h3>
+          <p>Everyday style and comfort.</p>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <img src="WhatsApp Image 2026-10-07 at 14.36.28 (1).jpeg" alt="Elegant fashion">
+        <div class="product-info">
+          <h3>Elegant Styles</h3>
+          <p>Beautiful looks for every occasion.</p>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <img src="WhatsApp Image 2026-10-07 at 14.36.28 (2).jpeg" alt="Women's fashion">
+        <div class="product-info">
+          <h3>Women's Fashion</h3>
+          <p>Style and confidence.</p>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <img src="WhatsApp Image 2026-10-07 at 14.36.28 (3).jpeg" alt="New fashion arrivals">
+        <div class="product-info">
+          <h3>New Arrivals</h3>
+          <p>Discover beautiful new looks.</p>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <img src="WhatsApp Image 2026-10-07 at 14.36.29 (1).jpeg" alt="Clothing collection">
+        <div class="product-info">
+          <h3>Clothing Collection</h3>
+          <p>Fashion for everyday life.</p>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <img src="WhatsApp Image 2026-10-07 at 14.36.30 (1).jpeg" alt="Classic fashion">
+        <div class="product-info">
+          <h3>Classic Looks</h3>
+          <p>Find your favourite style.</p>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <img src="WhatsApp Image 2026-10-07 at 14.36.31 (1).jpeg" alt="Fashion accessories">
+        <div class="product-info">
+          <h3>Accessories</h3>
+          <p>Complete your look.</p>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <img src="WhatsApp Image 2026-10-07 at 14.36.32 (1).jpeg" alt="Fashion essentials">
+        <div class="product-info">
+          <h3>Everyday Essentials</h3>
+          <p>Comfort meets style.</p>
+        </div>
+      </article>
+
+      <!-- Underwear 1 -->
+<article class="product-card">
+    <img src="WhatsApp Image 2026-10-07 at 14.36.32 (1).jpeg"
+         alt="Women's underwear">
+    <div class="product-info">
+        <h3>Women's Underwear</h3>
+        <p>Everyday comfort and essentials.</p>
+    </div>
+</article>
+
+<!-- Underwear 2 -->
+<article class="product-card">
+    <img src="WhatsApp Image 2026-10-07 at 14.36.32.jpeg"
+         alt="Black underwear">
+    <div class="product-info">
+        <h3>Comfort Underwear</h3>
+        <p>Comfortable everyday essentials.</p>
+    </div>
+</article>
+
+<!-- Shapewear -->
+<article class="product-card">
+    <img src="WhatsApp Image 2026-10-19 at 1.27.05.jpeg"
+         alt="Women's shapewear">
+    <div class="product-info">
+        <h3>Shapewear</h3>
+        <p>Comfortable shaping essentials.</p>
+    </div>
+</article>
+
+<!-- Dresses -->
+<article class="product-card">
+    <img src="WhatsApp Image 2026-10-19 at 11.7.05.jpeg"
+         alt="Women's dress">
+    <div class="product-info">
+        <h3>Women's Dresses</h3>
+        <p>Beautiful styles for every occasion.</p>
+    </div>
+</article>
+
+<!-- Women's Casual Wear -->
+<article class="product-card">
+    <img src="WhatsApp Image 2026-10-19 at 11.26.59.jpeg"
+         alt="Women's casual outfit">
+    <div class="product-info">
+        <h3>Casual Wear</h3>
+        <p>Relaxed styles for everyday wear.</p>
+    </div>
+</article>
+
+<!-- Children's Wear -->
+<article class="product-card">
+    <img src="WhatsApp Image 2026-10-19 at 11.27.00.jpeg"
+         alt="Children's matching outfits">
+    <div class="product-info">
+        <h3>Family Nightwear</h3>
+        <p>Lovely outfits for little ones.</p>
+    </div>
+</article>
+
+<!-- Men's Wear -->
+<article class="product-card">
+    <img src="WhatsApp Image 2026-10-19 at 11.27.03 - Copy.jpeg"
+         alt="Men's matching outfits">
+    <div class="product-info">
+        <h3>Men's Wear</h3>
+        <p>Smart and casual men's styles.</p>
+    </div>
+</article>
+
+<!-- Nightwear -->
+<article class="product-card">
+    <img src="WhatsApp Image 2026-10-19 at 11.27.05 - Copy.jpeg"
+         alt="Women's nightwear">
+    <div class="product-info">
+        <h3>Nightwear</h3>
+        <p>Comfortable styles for relaxing.</p>
+    </div>
+</article>
+
+<!-- Children's Clothing -->
+<article class="product-card">
+    <img src="WhatsApp Image 2026-10-19 at 11.27.06 - Copy.jpeg"
+         alt="Children's clothing">
+    <div class="product-info">
+        <h3>Children's Collection</h3>
+        <p>Comfort and style for children.</p>
+    </div>
+</article>
+
+<!-- Shapewear Collection -->
+<article class="product-card">
+    <img src="WhatsApp Image 2026-10-19 at 11.27.08.jpeg"
+         alt="Women's shapewear collection">
+    <div class="product-info">
+        <h3>Shapewear Collection</h3>
+        <p>Everyday shaping essentials.</p>
+    </div>
+</article>
+
+<!-- Men's Fashion -->
+<article class="product-card">
+    <img src="WhatsApp Image 2026-10-19 at 11.2703.jpeg"
+         alt="Men's fashion">
+    <div class="product-info">
+        <h3>Men's Fashion</h3>
+        <p>Stylish looks for men.</p>
+    </div>
+</article>
+
+<!-- Children's Underwear -->
+<article class="product-card">
+    <img src="WhatsApp Image 2026-10-19 at 11w.27.06.jpeg"
+         alt="Children's underwear">
+    <div class="product-info">
+        <h3>Girl's Pants</h3>
+        <p>Everyday comfort for children.</p>
+    </div>
+</article>
+
+<!-- Fabrics -->
+<article class="product-card">
+    <img src="WhatsApp Image 2026-1019 at 11.27.05.jpeg"
+         alt="Colourful fashion fabrics">
+    <div class="product-info">
+        <h3>Boy's boxer</h3>
+        <p>Beautiful fabrics and colourful designs.</p>
+    </div>
+</article>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="about-image">
+      <img src="logo.png" alt="Ruthyessential brand logo">
+    </div>
+
+    <div class="about-content">
+      <p class="eyebrow">OUR STORY</p>
+      <h2>About Ruthyessential</h2>
+      <p>
+        Ruthyessential is a fashion brand built around style,
+        elegance and confidence.
+      </p>
+      <p>
+        We believe fashion is a way to express who you are.
+        Our aim is to share beautiful fashion inspiration and
+        help our customers discover styles they love.
+      </p>
+      <a href="#contact" class="main-button">Contact Us</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="section-heading">
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h2>Contact Ruthyessential</h2>
+      <p>We would love to hear from you.</p>
+    </div>
+
+    <div class="business-contact">
+      <a class="contact-card" href="https://wa.me/2348035853344" target="_blank" rel="noopener">
+        <h3>WhatsApp</h3>
+        <p>08035853344</p>
+        <span>Chat with us</span>
+      </a>
+
+      <a class="contact-card" href="mailto:ruthyessential@gmail.com">
+        <h3>Email</h3>
+        <p>ruthyessential@gmail.com</p>
+        <span>Send us an email</span>
+      </a>
+
+      <div class="contact-card">
+        <h3>Social Media</h3>
+        <p>Ruthy Essential</p>
+        <span>Find us on social media</span>
+      </div>
+    </div>
+
+    <form id="contactForm" class="contact-form">
+      <h3>Send Us a Message</h3>
+
+      <label for="contactName">Full Name</label>
+      <input type="text" id="contactName" placeholder="Enter your name" required>
+
+      <label for="contactEmail">Email Address</label>
+      <input type="email" id="contactEmail" placeholder="Enter your email" required>
+
+      <label for="contactMessage">Your Message</label>
+      <textarea id="contactMessage" rows="5" placeholder="Write your message..." required></textarea>
+
+      <button type="submit" class="main-button">Send Message on WhatsApp</button>
+    </form>
+  </section>
+
+  <!-- MEMBER ACCOUNT -->
+  <section class="section login-section" id="account">
+    <div class="section-heading">
+      <p class="eyebrow">RUTHYESSENTIAL MEMBERS</p>
+      <h2>My Account</h2>
+      <p id="welcomeMessage">Welcome to Ruthyessential.</p>
+    </div>
+
+    <button type="button" class="main-button" id="logoutButton">Logout</button>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <img src="logo.png" alt="Ruthyessential logo">
+  <h2>Ruthyessential</h2>
+  <p>Style • Elegance • Confidence</p>
+
+  <div class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#collections">Collections</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <p class="copyright">
+    &copy; <span id="year"></span> Ruthyessential. All rights reserved.
+  </p>
+</footer>
+
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
